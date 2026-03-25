@@ -1,0 +1,55 @@
+strategy: evenly_spaced
+pages_per_doc: 3
+skip_first_n_pages: 5
+documents:
+  - id: g10_dari
+    path: grade_10/G10-Dr-Dari.pdf
+    document_language: fa
+    column_order: auto
+  - id: g11_dari
+    path: grade_11/G11-Dr-Dari.pdf
+    document_language: fa
+    column_order: auto
+  - id: g12_dari
+    path: grade_12/G12-Dr-Dari.pdf
+    document_language: fa
+    column_order: auto
+
+  - id: g10_pashto
+    path: grade_10/G10-Dr-Pashto.pdf
+    document_language: ps
+    column_order: auto
+  - id: g11_pashto
+    path: grade_11/G11-Dr-Pashto.pdf
+    document_language: ps
+    column_order: auto
+  - id: g12_pashto
+    path: grade_12/G12-Dr-Pashto.pdf
+    document_language: ps
+    column_order: auto
+
+  - id: g10_english
+    path: grade_10/G10-Ps-English.pdf
+    document_language: en
+    column_order: ltr
+  - id: g11_english
+    path: grade_11/G11-Ps-English.pdf
+    document_language: en
+    column_order: ltr
+  - id: g12_english
+    path: grade_12/G12-Ps-English.pdf
+    document_language: en
+    column_order: ltr
+
+  - id: g10_tafseer
+    path: grade_10/G10-Dr-Tafseer.pdf
+    document_language: ar
+    column_order: auto
+  - id: g11_tafseer
+    path: grade_11/G11-Dr-Tafseer.pdf
+    document_language: ar
+    column_order: auto
+  - id: g12_tafseer
+    path: grade_12/G12-Dr-Tafseer.pdf
+    document_language: ar
+    column_order: auto
